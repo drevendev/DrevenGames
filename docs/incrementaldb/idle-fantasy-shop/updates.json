@@ -1,6 +1,11 @@
 {
   "updates": [
     {
+      "version": "0.18.1",
+      "title": "From the Factory to the shelf",
+      "content": "Released on 1 January 2027\n\nFour iron hooks in storage, two tool rolls to make. How many hooks can you put up for sale? The Workshop now shows **1 (4)** beside the hook icon. Each roll takes one, so you can sell two and keep two for the Factory.\n\n- See all three slots of a Factory line together and check which materials you’ve already paid for.\n- If a job takes some stock while you’re choosing goods, adjust the quantity right on the shelf.\n- Start building the Quarry at Mine level 4, then get back to the shop. The Quarry takes one minute, the Salt Beds three, the Vein five and the Stonevein Gallery ten. You pay up front and can’t cancel construction.\n\n**Updating from 0.18.0?** Export a backup in Settings first. Your open mine layers carry over. Keep the backup in case you return to 0.18.0.\n\n[Play Idle Fantasy Shop](https://drevengames.itch.io/idle-fantasy-shop) · [Full patch notes](https://drevengames.itch.io/idle-fantasy-shop/devlog/1953235/0181-from-the-factory-to-the-shelf) · [Читать на русском](https://drevengames.itch.io/idle-fantasy-shop/devlog/1953236/0181-)"
+    },
+    {
       "version": "0.18.0",
       "title": "The Factory opens in Latchford",
       "content": "Released on 26 December 2026\n\nWhat would you put in the third slot? Set your Factory to forge iron hooks once, then make tool rolls twice. Add a utility knife to finish the set, or leave the slot empty and let the line loop while you mine.\n\n- Reach level 10 in both the Workshop and the Forge to unlock the Factory in Upgrades.\n- At Factory level 5, buy Stock target to keep a few spare knives without filling your storage.\n- Expand to five independent lines and sell matching sets to Tinkers.\n\n**Returning from 0.17?** Export a backup in Settings first. The old Batch Board queue clears on import, and unused materials from its unfinished cycle return to storage.\n\n[Play Idle Fantasy Shop](https://drevengames.itch.io/idle-fantasy-shop) · [Full patch notes](https://drevengames.itch.io/idle-fantasy-shop/devlog/1916660/018-the-factory-opens-in-latchford)"
